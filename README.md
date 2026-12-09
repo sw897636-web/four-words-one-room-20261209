@@ -9,7 +9,7 @@ Entry for the [make.fun](https://make.fun) bounty
 
 ## The entry
 
-> Full team on the call, screen still shared. To be fair, I thought my mic was muted.
+> Final interview, all four of them nodding along. Honestly I'd take any job at this point — I mean this one, obviously this one.
 
 One line (83 characters): a sentence of direct speech a person said out
 loud in a room and immediately regretted, with one sentence of context

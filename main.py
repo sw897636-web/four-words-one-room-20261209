@@ -7,7 +7,7 @@ before it — to /output/entry.txt.
 
 import os
 
-ENTRY = "Full team on the call, screen still shared. To be fair, I thought my mic was muted."
+ENTRY = "Final interview, all four of them nodding along. Honestly I'd take any job at this point — I mean this one, obviously this one."
 
 
 def main() -> None:
